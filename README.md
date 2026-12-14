@@ -1,5 +1,12 @@
 # Voca — 离线艾宾浩斯背单词
 
+<p align="center">
+  <a href="https://img.shields.io/badge/Platform-Windows-0078D6"><img src="https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white" alt="Windows App"></a>
+  <a href="https://img.shields.io/badge/Operation-100%25%20Offline-2E8B57"><img src="https://img.shields.io/badge/Operation-100%25%20Offline-2E8B57" alt="Offline First"></a>
+  <a href="https://img.shields.io/badge/Learning-Ebbinghaus-6E56CF"><img src="https://img.shields.io/badge/Learning-Ebbinghaus-6E56CF" alt="Ebbinghaus Review"></a>
+  <a href="https://img.shields.io/badge/Export-PDF-BB2D3B"><img src="https://img.shields.io/badge/Export-PDF-BB2D3B" alt="PDF Export"></a>
+</p>
+
 **Voca** 是一款离线单机的艾宾浩斯遗忘曲线背单词软件（Windows）。背诵、计划表生成、生词本管理、拼词训练、多页 PDF 导出全部 **100% 离线**可用：不注册账号、不上传数据，学习进度只存在你自己的电脑里。仅「在线词典查询」在你主动使用时按需联网。
 
 ## 特色功能
